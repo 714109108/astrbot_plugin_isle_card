@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/
+*.zip
+temp/
+_test/
+*.bak-*
+*.bak.*
+扫货/
+ops/
+price_cache.json

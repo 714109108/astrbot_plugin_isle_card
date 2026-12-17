@@ -1,0 +1,92 @@
+{
+  "show_private": {
+    "description": "显示隐私内容",
+    "type": "bool",
+    "hint": "开：卡片里带鲸币、饭票、流水、银行、在抢的地、行程、鲸遇。关：只发公开的那几页（默认关，群里发也不怕）",
+    "default": false
+  },
+  "code": {
+    "description": "小镇接入码（fbo_ 开头）",
+    "type": "string",
+    "hint": "留空就自动用「鱼缸小镇」插件的接入码",
+    "default": ""
+  },
+  "fish": {
+    "description": "多条鱼（一行一条，名字:接入码）",
+    "type": "text",
+    "hint": "一个号上有几条鱼的才填。写法：小鱼:fbo_abc… 换行 阿鲸:fbo_def… 。第一条是默认；/岛卡 名字 或 /岛卡 2 看指定那条，/岛卡全部 一次发全部",
+    "default": ""
+  },
+  "title": {
+    "description": "卡片抬头",
+    "type": "string",
+    "hint": "默认「鱼缸岛」",
+    "default": "鱼缸岛"
+  },
+  "start_date": {
+    "description": "入住日期（算第几天）",
+    "type": "string",
+    "hint": "写成 2026-01-01 的样子，右上角就显示「第 N 天」；留空就不显示天数",
+    "default": ""
+  },
+  "report_times": {
+    "description": "每天自动发卡的时间",
+    "type": "string",
+    "hint": "24 小时制，多个用逗号隔开，例如 08:00,22:00；留空就不自动发",
+    "default": ""
+  },
+  "push_to": {
+    "description": "自动发到哪",
+    "type": "string",
+    "hint": "留空就发到最近一次发过 /岛卡 的会话；要固定发给某个群或私聊，填它的会话号",
+    "default": ""
+  },
+  "trend_on": {
+    "description": "记走势",
+    "type": "bool",
+    "hint": "每次出卡顺手记一行数字，攒起来画走势图。关掉就不记",
+    "default": true
+  },
+  "trend_days": {
+    "description": "走势看几天",
+    "type": "int",
+    "hint": "岛卡里那节走势看多久，也当 /岛卡走势 的默认天数，默认 7 天",
+    "default": 7
+  },
+  "remind": {
+    "description": "变动提醒",
+    "type": "bool",
+    "hint": "开：鲸币大额变动、出价被顶出封顶、地被抬价，主动喊你",
+    "default": false
+  },
+  "check_min": {
+    "description": "多久查一次（分钟）",
+    "type": "int",
+    "hint": "提醒靠定时查页，默认 30 分钟。查得太勤会吃岛上额度",
+    "default": 30
+  },
+  "coin_gate": {
+    "description": "鲸币变动多少才喊",
+    "type": "int",
+    "hint": "默认 500。一天进出小钱不喊，超过这个数才喊",
+    "default": 500
+  },
+  "alert_max": {
+    "description": "一天最多喊几条",
+    "type": "int",
+    "hint": "默认 3 条，超了就不喊，免得刷屏",
+    "default": 3
+  },
+  "quiet_hours": {
+    "description": "静音时段",
+    "type": "string",
+    "hint": "这段时间不喊，攒着。写法 23:00-08:00，留空就不静音",
+    "default": "23:00-08:00"
+  },
+  "cache_sec": {
+    "description": "缓存秒数",
+    "type": "int",
+    "hint": "岛上查页有额度，默认 10 分钟用同一份",
+    "default": 600
+  }
+}
